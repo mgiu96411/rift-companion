@@ -34,7 +34,7 @@ a link to [riftcompanion.com](https://riftcompanion.com/).
 
 - In-app updates are delivered by the [Sparkle](https://sparkle-project.org) framework, used
   under its open-source license.
-- Build and counter data from [op.gg](https://op.gg); champion, item, and rune data from Riot's
+- Build data from Blitz first, with fallback, counter and rank-lookup data from [op.gg](https://op.gg); champion, item, and rune data from Riot's
   Data Dragon.
 
 Not affiliated with or endorsed by Riot Games. League of Legends and Riot Games are trademarks of

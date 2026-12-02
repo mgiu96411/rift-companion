@@ -24,8 +24,15 @@ second monitor or phone for stats. Rift Companion is the native Mac alternative.
 Rift Companion injects nothing and reads no game memory. The app uses local
 League APIs and writes to your client only when you choose Apply Runes and confirm each create or
 update of one rune page that Rift Companion owns. It never deletes a page or replaces one you
-made, and it never changes League when you export an item-set file. Riot's policies can change, and your account is your
+made. The experimental Import Item Set, also only after you confirm, tries to add one new item set
+and never replaces or deletes yours; exporting an item-set file never changes League. Riot's policies can change, and your account is your
 responsibility.
+
+## What if Import Item Set doesn't work?
+
+It is experimental and not verified on every League client version. It never replaces or deletes
+your item sets, and counts as successful only after the app reads the new set back. If it can't
+import, save the item set as a JSON file and import it yourself in the League client.
 
 ## What permissions does it need?
 
@@ -40,15 +47,21 @@ No. It reads, you play. No automation of any kind.
 
 ## Where does the data come from?
 
-Popular builds and counters come from [op.gg](https://op.gg); rank lookups send Riot IDs and
+Builds come from Blitz first, with [op.gg](https://op.gg) as the fallback, and counters come from
+op.gg. Blitz requests carry the champion, queue, role and opposing champion, not account details.
+Rank lookups send Riot IDs and
 region to op.gg; champion, item and rune data come from Riot Data Dragon; live game state comes
 from local client APIs. Expanding a loading-review player row sends game name, tag line, region,
 and a recent-match limit to op.gg. The response includes match identifiers and participant
 champion names; Rift Companion uses only the champion names for its summary. Rift Companion sends
-a random, stable install identifier plus app and macOS versions at launch and roughly every five
-minutes, with no in-app off switch. Optional feedback and surveys reuse the identifier, and
+a basic heartbeat at launch and roughly every five minutes: a random, stable per-install
+identifier, app version, macOS major version only, platform (Mac), build channel and CPU
+architecture. It has no in-app off switch. Optional detailed usage statistics are on by default
+(coarse time the app was open per broad League phase, daily feature use, and setup and connection
+status; no Riot IDs, match or champion data); a Settings switch turns off and discards only those
+details. Optional feedback and surveys reuse the identifier, and
 showing the main window fetches optional survey configuration. Availability checks run at launch
-and before previewing and performing a confirmed Rune Apply. Cloudflare processes requests and can see IP addresses. See the
+and before previewing and performing a confirmed Rune Apply or experimental Import Item Set. Cloudflare processes requests and can see IP addresses. See the
 [privacy policy](https://riftcompanion.com/privacy) for fields and retention.
 
 ## What do I need?

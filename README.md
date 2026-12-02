@@ -45,6 +45,9 @@ app of its kind built for the Mac. A League overlay is no longer a Windows-only 
 - **Gold** — hold Tab for your lane gold lead and per-champion totals; release and it's gone.
 - Panels show on your terms (hold Tab, tap the shop key, or always-on). Drag any panel in game
   to move it; positions are saved per game mode — Summoner's Rift, ARAM and Arena.
+- **New in 1.5.1** — builds from Blitz first with OP.GG as the fallback; 22 app languages with
+  official Riot names in all 28 languages; a customizable Shop key combination (including
+  Cmd+F); individual always-visible pins for overlay panels; balanced Settings cards.
 
 ![In-game build and matchup panels](screenshots/overlay-builds.png)
 ![Enemy summoner-spell cooldown timers](screenshots/cooldowns.png)
@@ -70,8 +73,10 @@ and the app's code signature and notarization are verifiable with built-in macOS
 
 - **No injection or memory reading.** The app uses local League APIs and writes only when you
   choose Apply Runes and confirm each create or update of one rune page that Rift Companion owns;
-  it never deletes pages or replaces yours. Item-set export saves a JSON file you choose and does
-  not change League; you import it yourself.
+  it never deletes pages or replaces yours. The experimental Import Item Set, also only after you
+  confirm, tries to add one new item set, counts it as saved only after reading it back, and never
+  replaces or deletes your own sets; it may not work on every client version. Item-set export saves
+  a JSON file you choose and does not change League; you import it yourself.
 - **Official local APIs only** — the same ones Riot's guidelines permit.
 - **Showing panels with Tab needs no permissions.** In-game panel dragging needs Accessibility,
   which the app asks for once, outside a match; enabling Shop uses a letter key by default and
@@ -82,13 +87,18 @@ Riot's policies can change, and your account is your responsibility.
 
 ## Privacy
 
-Rank lookups send Riot IDs and region to op.gg. Expanding a loading-review player row sends that
+Build recommendation requests to Blitz carry the champion, queue, role and opposing champion, not
+League client credentials or account identity. Rank lookups send Riot IDs and region to op.gg. Expanding a loading-review player row sends that
 player's game name, tag line, region, and a recent-match limit. The op.gg response includes match
 identifiers and participant champion names; the app uses only the champion names for its summary.
-The macOS app sends a random, stable install identifier plus app and macOS versions at
-launch and roughly every five minutes, with no in-app off switch. Optional feedback and surveys
-reuse the identifier. Showing the main window fetches the optional survey configuration;
-availability checks run at launch and before previewing and performing a confirmed Rune Apply. Cloudflare processes
+The macOS app sends a basic heartbeat at launch and roughly every five minutes: a random, stable
+per-install identifier, app version, macOS major version only, platform (Mac), build channel and
+CPU architecture; it has no in-app off switch. Optional detailed usage statistics are on by
+default (coarse time the app was open per broad League phase, daily feature use, and setup and
+connection status; no Riot IDs, match or champion data), and a Settings switch turns off and
+discards only those details. Optional feedback and surveys reuse the identifier. Showing the main
+window fetches the optional survey configuration; availability checks run at launch and before
+previewing and performing a confirmed Rune Apply or experimental Import Item Set. Cloudflare processes
 these requests and can see IP addresses. Full details:
 [riftcompanion.com/privacy](https://riftcompanion.com/privacy).
 
@@ -119,7 +129,7 @@ It is **not** open source; no source code is published in this repository.
 
 ## Credits
 
-Build and counter data from [op.gg](https://op.gg). Champion, item and rune data from Riot's
+Build data from Blitz first, with fallback, counter and rank-lookup data from [op.gg](https://op.gg). Champion, item and rune data from Riot's
 Data Dragon. In-app updates delivered by the open-source
 [Sparkle](https://sparkle-project.org) framework.
 

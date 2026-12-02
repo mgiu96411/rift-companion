@@ -9,6 +9,17 @@ Versions use a two-part `MAJOR.MINOR` scheme. Builds before 1.3 shipped under th
 internal labels (1.1 shipped as build 1.1.1, 1.2 as build 1.1.2); GitHub Releases carry the
 public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix only).
 
+## 1.5.1 — December 2026
+
+- Rift Companion now speaks 22 languages, with item, champion, rune and spell names in all 28 official Riot languages. Changing the language offers a Restart button that is enabled only when the effective language actually changes.
+- Builds now come from Blitz first, with OP.GG as the fallback. Builds, runes and skill guidance shown together come from the same source.
+- Experimental: Import Item Set. After you confirm, Rift Companion tries to add one new item set to League and counts it as a success only after reading it back. It never replaces or deletes your own item sets. It may not work on every League client version; if it can't, save the item set as a JSON file and import it yourself.
+- Apply Runes is unchanged: it asks before every create or update and only touches the rune page Rift Companion owns.
+- Set your own Shop key combination, including Cmd+F.
+- Pin any overlay panel individually so it stays visible without holding Tab.
+- Fixed outdated Tahm Kench advice about W and Devour.
+- Settings cards are balanced across the columns, and opening Settings no longer resizes the window.
+
 ## 1.5.0 — November 2026
 
 - Refreshed Mac interface across Live, Home, Setup and What's New.

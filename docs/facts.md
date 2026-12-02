@@ -29,12 +29,12 @@ no longer a Windows-only thing.
 | Distribution | [riftcompanion.com/download](https://riftcompanion.com/download) and [GitHub Releases](../../../releases) |
 | Signing | Developer ID-signed and Apple-notarized |
 | Updates | In-app auto-update from version 1.3 (Sparkle, EdDSA-signed) |
-| Safety posture | No code injection, memory reading, or gameplay automation; client writes are limited to a confirmed Apply Runes (create/update and select one app-owned rune page; no deletes, no replacing other pages); item-set export saves a user-chosen JSON file and does not change League |
+| Safety posture | No code injection, memory reading, or gameplay automation; client writes are limited to a confirmed Apply Runes (create/update and select one app-owned rune page; no deletes, no replacing other pages) and an experimental, confirmed Import Item Set (tries to add one new item set; success only after readback; never replaces or deletes the user's sets; may not work on every client version); item-set export saves a user-chosen JSON file and does not change League |
 | macOS permissions | Accessibility for in-game dragging (requested once, outside a match); Input Monitoring when Shop is enabled; showing panels with Tab needs none |
 | Anti-cheat | Runs alongside the embedded Vanguard anti-cheat on macOS |
-| Data sources | op.gg (builds/counters, rank lookups using Riot IDs plus region, and an optional recent-match response containing match identifiers and participant champion names after sending game name/tag/region/limit; the app uses only champion names for its summary), Riot Data Dragon, Riot's local client APIs |
-| Usage data | Stable install ID plus app and macOS versions at launch and about every five minutes; no in-app off switch; reused for optional feedback/surveys; Cloudflare sees request IP |
-| Other service requests | Survey configuration when the main window is shown; availability status at launch and before previewing and performing a confirmed Rune Apply; each availability request logs a `launch`-kind event without install ID |
+| Data sources | Blitz (builds first; requests carry champion, queue, role and opposing champion, not account details), op.gg (fallback builds, counters, rank lookups using Riot IDs plus region, and an optional recent-match response containing match identifiers and participant champion names after sending game name/tag/region/limit; the app uses only champion names for its summary), Riot Data Dragon, Riot's local client APIs |
+| Usage data | Basic heartbeat at launch and about every five minutes: stable per-install ID, app version, macOS major version only, platform (Mac), build channel, CPU architecture; no in-app off switch. Optional detailed usage statistics (coarse time open per broad League phase, daily feature use, setup/connection status; no Riot IDs, match or champion data) are on by default; a Settings switch turns off and discards only those details. ID reused for optional feedback/surveys; Cloudflare sees request IP |
+| Other service requests | Survey configuration when the main window is shown; availability status at launch and before previewing and performing a confirmed Rune Apply or experimental Import Item Set; each availability request logs a `launch`-kind event without install ID |
 | Developer | Jose Mariano Macri (indie) |
 | Website | [riftcompanion.com](https://riftcompanion.com/) |
 | Affiliation | Not endorsed by or affiliated with Riot Games |
@@ -45,7 +45,8 @@ no longer a Windows-only thing.
 
 - **Champ select:** popular runes and the current-patch build when you lock a champion, plus your
   selected rune page explained in Riot's official words.
-- **Apply Runes and item files:** review the full OP.GG rune page and apply it yourself (every create or update confirmed); save the displayed popular build as an item-set JSON file to import yourself in the League client.
+- **Apply Runes and item files:** review the full OP.GG rune page and apply it yourself (every create or update confirmed); builds come from Blitz first with OP.GG as fallback; save the displayed build as an item-set JSON file to import yourself in the League client, or try the experimental direct Import Item Set after confirming (the JSON file is the fallback).
+- **1.5.1 also adds:** 22 app languages with official Riot names in all 28 languages, a customizable Shop key combination including Cmd+F, individual always-visible overlay pins, balanced Settings cards, and a fix for outdated Tahm Kench W/Devour advice.
 - **In game:** popular-build and matchup/counter-build panels pinned beside the League window.
 - **Cooldowns:** click an enemy summoner spell when it's used; the timer counts back up, item-
   and level-aware. Manual marking only.

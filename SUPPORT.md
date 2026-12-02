@@ -32,7 +32,8 @@ read — every issue and discussion gets looked at.
 
 Rift Companion uses official local Riot APIs, with no input automation or memory reading. The
 app writes to the client only through the confirmed Apply Runes action (one app-owned rune page,
-selected as current); item-set export saves a file and does not change League. Requests
+selected as current) and the experimental, confirmed Import Item Set (one new item set; never
+replaces or deletes yours); item-set export saves a file and does not change League. Requests
 that need automation or hidden game state (e.g. enemy ability/ultimate cooldowns) are out of
 scope on purpose — see the
 [feature-request template](.github/ISSUE_TEMPLATE/feature_request.yml).

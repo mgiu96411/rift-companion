@@ -13,7 +13,8 @@ body:
     attributes:
       value: >
         Heads-up on scope: Rift Companion uses Riot's official local APIs, never automates input,
-        and reads no game memory. The only client write is Apply Runes, which can
+        and reads no game memory. Client writes are limited to Apply Runes, which can
         create/update one app-owned rune page and select it as current after explicit confirmation
-        (no deletion, no replacing your pages); item sets are saved to a file you import yourself. Ideas that need automation, memory reading, or hidden game state
+        (no deletion, no replacing your pages), and the experimental Import Item Set, which tries to
+        add one new item set after confirmation (never replacing or deleting yours); item sets can also be saved to a file you import yourself. Ideas that need automation, memory reading, or hidden game state
         (e.g. enemy ability/ultimate cooldowns) are out of scope on purpose. Everything else is fair game.
