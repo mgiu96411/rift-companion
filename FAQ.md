@@ -71,7 +71,7 @@ macOS 14 (Sonoma) or later, Apple silicon, and League of Legends installed. It's
 ## Is there a Rift Companion for Windows?
 
 Yes, as a separate, **unsigned Windows 1.0.0 open beta** for Windows 10 and 11 (64-bit x64): free,
-no account, no invitation code. It is a native Windows app, not the Mac app running on Windows, and
+no account. It is a native Windows app, not the Mac app running on Windows, and
 it is not promised to match the Mac app feature for feature. Download it from
 [riftcompanion.com/download#windows](https://riftcompanion.com/download#windows); step-by-step in
 [docs/windows.md](docs/windows.md).

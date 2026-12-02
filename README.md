@@ -14,7 +14,7 @@ Overwolf and is Windows-only.
 no account
 
 **[⬇ Download for Windows (unsigned open beta)](https://riftcompanion.com/download#windows)** · Windows 10/11 ·
-64-bit (x64) · free · no account · no invitation code · the installer is **not signed**, so Windows
+64-bit (x64) · free · no account · the installer is **not signed**, so Windows
 may warn about an unknown publisher
 
 > Rift Companion is a free, **closed-source** app. This repository is its official public home for
@@ -70,7 +70,7 @@ version 1.3 it updates itself in-app. Full steps and fixes: **[docs/install.md](
 ## Windows 1.0.0 open beta (unsigned)
 
 Rift Companion also has a separate, native **Windows 1.0.0 open beta** (Windows 10 and 11, 64-bit
-x64). It is a free public download: no invitation code, no account, no payment. It is a beta —
+x64). It is a free public download: no account, no payment. It is a beta —
 expect rough edges and updates — and it is **not** the Mac app running on Windows.
 
 - **Download:** [riftcompanion.com/download#windows](https://riftcompanion.com/download#windows)

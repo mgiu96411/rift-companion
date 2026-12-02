@@ -1,7 +1,7 @@
 # Windows open beta — install guide
 
 Rift Companion for Windows is a separate, native **1.0.0 open beta**. It is free: no account, no
-invitation code, no payment. It is a beta, so expect rough edges and updates. It is not the Mac app
+payment. It is a beta, so expect rough edges and updates. It is not the Mac app
 running on Windows and is not promised to match the Mac app feature for feature.
 
 ## Unsigned beta — read before you install

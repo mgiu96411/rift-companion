@@ -62,7 +62,7 @@ feature for feature. See the Windows table below.
 
 | Fact | Value |
 |---|---|
-| Status | Open beta; free; no account, no invitation code, no payment |
+| Status | Open beta; free; no account, no payment |
 | Version / identifier | Windows 1.0.0 open beta / `1.0.0-windows-public-beta.3` |
 | Platform | Native Windows desktop app; Windows 10 or 11, 64-bit (x64), physical PC with League installed |
 | Not claimed | Windows on ARM, virtual machines, other operating systems |

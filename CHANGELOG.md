@@ -112,7 +112,7 @@ versions at the top of the file; a manual Windows docs sync must preserve this s
 
 ## Windows 1.0.0 open beta — December 2026
 
-- First open beta of Rift Companion for Windows 10 and 11 (64-bit x64): Live, Home, What's New and Setup. Free, with no sign-up or invitation code. It is a separate native app, not the Mac app running on Windows.
+- First open beta of Rift Companion for Windows 10 and 11 (64-bit x64): Live, Home, What's New and Setup. Free, with no sign-up. It is a separate native app, not the Mac app running on Windows.
 - The installer and app are **unsigned**, so Windows may warn about an unknown publisher or show a SmartScreen prompt, and some PCs that use Smart App Control or an organization policy can block an unsigned app. Verify the download by SHA-256.
 - Builds come from Blitz first, with OP.GG as the fallback. Pick the app language in Setup, set a shop key chord such as Ctrl+Alt+P, and set each overlay panel to Always visible.
 - Apply Runes asks before every create or update. Item sets export to a JSON file you choose; the Windows beta does not import item sets directly into League.
