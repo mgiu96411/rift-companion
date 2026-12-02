@@ -15,6 +15,8 @@ Those apps run on Overwolf, which doesn't exist for macOS — they will not run 
 Rift Companion is the native Mac alternative: champ-select runes and builds, in-game panels, and
 summoner-spell timers, built directly for the Mac League client. See the
 [comparison in the README](../README.md#rift-companion-vs-the-windows-only-companions-on-mac).
+Rift Companion also has a separate, unsigned [Windows open beta](windows.md) (Windows 10/11, x64)
+if you want a native League companion on a Windows PC too.
 
 ## "Is enemy Flash up?"
 

@@ -9,6 +9,9 @@ Versions use a two-part `MAJOR.MINOR` scheme. Builds before 1.3 shipped under th
 internal labels (1.1 shipped as build 1.1.1, 1.2 as build 1.1.2); GitHub Releases carry the
 public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix only).
 
+The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
+section at the end of this file.
+
 ## 1.5.1 — December 2026
 
 - Rift Companion now speaks 22 languages, with item, champion, rune and spell names in all 28 official Riot languages. Changing the language offers a Restart button that is enabled only when the effective language actually changes.
@@ -101,6 +104,19 @@ public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix o
 - Main window with Live, Home, What's New, and Settings tabs, launched from the menu-bar icon.
 - ARAM support, resolution-aware scaling, and brand polish (logo violet, hextech gold).
 - Anonymous, opt-out usage ping — never your Riot ID, summoner name, or game data.
+
+# Windows open beta changelog
+
+This section is separate from the Mac timeline above. The Mac release helper prepends only new Mac
+versions at the top of the file; a manual Windows docs sync must preserve this section.
+
+## Windows 1.0.0 open beta — December 2026
+
+- First open beta of Rift Companion for Windows 10 and 11 (64-bit x64): Live, Home, What's New and Setup. Free, with no sign-up or invitation code. It is a separate native app, not the Mac app running on Windows.
+- The installer and app are **unsigned**, so Windows may warn about an unknown publisher or show a SmartScreen prompt, and some PCs that use Smart App Control or an organization policy can block an unsigned app. Verify the download by SHA-256.
+- Builds come from Blitz first, with OP.GG as the fallback. Pick the app language in Setup, set a shop key chord such as Ctrl+Alt+P, and set each overlay panel to Always visible.
+- Apply Runes asks before every create or update. Item sets export to a JSON file you choose; the Windows beta does not import item sets directly into League.
+- Not in the Windows beta: the iPhone companion, phone pairing, accounts and payments. Not yet verified in an actual League or Vanguard match.
 
 ---
 

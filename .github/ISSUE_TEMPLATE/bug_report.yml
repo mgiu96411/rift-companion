@@ -4,26 +4,33 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for reporting. Rift Companion is a native macOS overlay for League of Legends — the more detail, the faster the fix.
+      value: Thanks for reporting. Rift Companion is a native overlay for League of Legends on macOS, with a separate unsigned Windows open beta. The more detail, the faster the fix.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: ["Mac", "Windows (open beta)"]
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
       label: What happened?
-      description: What did you expect, and what actually happened?
+      description: What did you expect, and what actually happened? If Windows blocked or warned about the installer or app, include the exact message.
     validations:
       required: true
   - type: input
-    id: macos
+    id: os-version
     attributes:
-      label: macOS version
-      placeholder: e.g. macOS 14.5 (Sonoma), Apple silicon
+      label: Operating system version
+      placeholder: e.g. macOS 14.5 (Sonoma), Apple silicon, or Windows 11 (x64)
     validations:
       required: true
   - type: input
     id: app-version
     attributes:
       label: Rift Companion version
-      placeholder: e.g. 1.5.1 (see the menu-bar icon → About)
+      placeholder: e.g. 1.5.1 (see the menu-bar icon → About on Mac) or Windows 1.0.0 open beta
     validations:
       required: true
   - type: dropdown

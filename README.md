@@ -13,6 +13,10 @@ Overwolf and is Windows-only.
 **[⬇ Download for Mac](https://riftcompanion.com/download)** · macOS 14+ · Apple silicon · free ·
 no account
 
+**[⬇ Download for Windows (unsigned open beta)](https://riftcompanion.com/download#windows)** · Windows 10/11 ·
+64-bit (x64) · free · no account · no invitation code · the installer is **not signed**, so Windows
+may warn about an unknown publisher
+
 > Rift Companion is a free, **closed-source** app. This repository is its official public home for
 > downloads ([Releases](../../releases)), documentation, changelog, and support — the product site
 > is [riftcompanion.com](https://riftcompanion.com/).
@@ -63,6 +67,35 @@ app of its kind built for the Mac. A League overlay is no longer a Windows-only 
 The app is Developer ID-signed and Apple-notarized, so macOS opens it without warnings. From
 version 1.3 it updates itself in-app. Full steps and fixes: **[docs/install.md](docs/install.md)**.
 
+## Windows 1.0.0 open beta (unsigned)
+
+Rift Companion also has a separate, native **Windows 1.0.0 open beta** (Windows 10 and 11, 64-bit
+x64). It is a free public download: no invitation code, no account, no payment. It is a beta —
+expect rough edges and updates — and it is **not** the Mac app running on Windows.
+
+- **Download:** [riftcompanion.com/download#windows](https://riftcompanion.com/download#windows)
+  (`RiftCompanion-Windows-Public-Beta-Setup-1.0.0-windows-public-beta.3-win-x64.exe`).
+- **Requirements:** Windows 10 or 11, x64, on a physical PC with League of Legends installed.
+  Windows on ARM and virtual machines are not claimed as compatible.
+- **Unsigned installer:** this beta installer and app are **not signed**, so Windows may warn about
+  an unknown publisher or show a SmartScreen prompt, and some PCs that use Smart App Control or an
+  organization policy can block an unsigned app. We do not ask you to turn off any Windows
+  security feature. Compare your download
+  against the published SHA-256 — see [docs/verify.md](docs/verify.md#windows-open-beta).
+- **What it does:** Live, Home, What's New and Setup; popular runes and builds (Blitz first, OP.GG
+  as the fallback); Apply Runes only when you choose it and confirm; item-set export to a JSON file
+  you choose (no direct import into League on Windows); app language picker in Setup; a
+  customizable shop key chord (for example Ctrl+Alt+P) and per-panel Always visible.
+- **Not tested against a live match yet:** it has not been verified in an actual League/Vanguard
+  match, and Riot has not approved it.
+- **Updates:** the app checks a signed update feed and can be marked as requiring an update, or
+  switched off remotely if something is wrong; the app then tells you what to do next.
+- **Not in the Windows beta:** the iPhone companion, phone pairing, accounts and payments.
+
+The Mac app stays Developer ID-signed and Apple-notarized; none of the Mac specifics on this page
+(menu bar, Accessibility, Input Monitoring, notarization) apply to Windows. Step-by-step:
+**[docs/windows.md](docs/windows.md)**.
+
 ## Verify your download
 
 Every release ships with a `SHA256SUMS-<version>.txt` you can check the `.dmg`/`.zip` against,
@@ -99,19 +132,25 @@ connection status; no Riot IDs, match or champion data), and a Settings switch t
 discards only those details. Optional feedback and surveys reuse the identifier. Showing the main
 window fetches the optional survey configuration; availability checks run at launch and before
 previewing and performing a confirmed Rune Apply or experimental Import Item Set. Cloudflare processes
-these requests and can see IP addresses. Full details:
-[riftcompanion.com/privacy](https://riftcompanion.com/privacy).
+these requests and can see IP addresses. The Windows open beta has no account or payment and
+contacts riftcompanion.com for availability, update checks and a basic heartbeat tied to a random
+install identifier (app version, coarse Windows version, platform, channel, architecture). Full
+details: [riftcompanion.com/privacy](https://riftcompanion.com/privacy).
 
 ## Requirements
 
 macOS 14 (Sonoma) or later · Apple silicon · League of Legends installed · free, no account.
 
+Windows 1.0.0 open beta: Windows 10 or 11 · 64-bit (x64) physical PC · League of Legends installed ·
+free, no account. No ARM or virtual-machine claim.
+
 ## Docs
 
 - [FAQ](FAQ.md) — including *"Is there a League of Legends overlay for Mac?"* and
   *"Will it get me banned?"*
-- [Install & troubleshooting](docs/install.md)
-- [Verify a download](docs/verify.md)
+- [Install & troubleshooting](docs/install.md) (Mac)
+- [Windows open beta guide](docs/windows.md)
+- [Verify a download](docs/verify.md) (Mac and Windows)
 - [Product facts](docs/facts.md) — canonical one-page summary
 - [Use cases](docs/use-cases.md) — what players actually use it for
 - [Changelog](CHANGELOG.md) · full history at

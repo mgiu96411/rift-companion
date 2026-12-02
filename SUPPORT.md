@@ -8,6 +8,8 @@ read — every issue and discussion gets looked at.
 - **[FAQ](FAQ.md)** — bans, permissions, data sources, requirements.
 - **[Install & troubleshooting](docs/install.md)** — "damaged" downloads, panels not showing,
   uninstalling.
+- **[Windows open beta guide](docs/windows.md)** — unsigned installer warnings, requirements, what
+  is and isn't included.
 - **[Changelog](https://riftcompanion.com/changelog)** — your problem may already be fixed;
   update to the latest version first.
 
@@ -24,6 +26,7 @@ read — every issue and discussion gets looked at.
 ## What to include in a bug report
 
 - macOS version (e.g. macOS 14.5, Apple silicon) and Rift Companion version (menu-bar icon → About).
+  For the Windows open beta: your Windows version and the Rift Companion version shown in the app.
 - Game mode (Summoner's Rift, ARAM, Arena, or champ select only).
 - What you expected, what happened instead, and steps to reproduce.
 - A screenshot helps enormously for overlay-position or rendering issues.

@@ -68,10 +68,38 @@ and before previewing and performing a confirmed Rune Apply or experimental Impo
 
 macOS 14 (Sonoma) or later, Apple silicon, and League of Legends installed. It's free, no account.
 
+## Is there a Rift Companion for Windows?
+
+Yes, as a separate, **unsigned Windows 1.0.0 open beta** for Windows 10 and 11 (64-bit x64): free,
+no account, no invitation code. It is a native Windows app, not the Mac app running on Windows, and
+it is not promised to match the Mac app feature for feature. Download it from
+[riftcompanion.com/download#windows](https://riftcompanion.com/download#windows); step-by-step in
+[docs/windows.md](docs/windows.md).
+
+## Is the Windows installer signed?
+
+No. The open beta installer and app are **not signed**, so Windows may warn about an unknown
+publisher or show a SmartScreen prompt, and some PCs that use Smart App Control or an organization
+policy can block an unsigned app. We do not ask you to turn off any Windows security feature. Compare
+your download against the published SHA-256 — see
+[docs/verify.md](docs/verify.md#windows-open-beta). The Mac app stays Developer ID-signed and
+Apple-notarized.
+
+## What does the Windows open beta do?
+
+Live, Home, What's New and Setup tabs; popular runes and builds (Blitz first, OP.GG as the
+fallback); Apply Runes only when you choose it and confirm; item-set export to a JSON file you
+choose (it does not import directly into League on Windows); an app-language picker in Setup; a
+customizable shop key chord such as Ctrl+Alt+P; and per-panel Always visible. It has not been
+verified in an actual League or Vanguard match, and Riot has not approved it. The iPhone companion,
+phone pairing, accounts and payments are not part of it. It works on a physical x64 PC; Windows on
+ARM and virtual machines are not claimed.
+
 ## How do I know my download is genuine?
 
 Every release is Developer ID-signed, Apple-notarized, and ships with SHA-256 checksums you can
-check with built-in macOS tools — see [docs/verify.md](docs/verify.md).
+check with built-in macOS tools — see [docs/verify.md](docs/verify.md). The Windows open beta
+installer is not signed; verify it by SHA-256 ([Windows steps](docs/verify.md#windows-open-beta)).
 
 ## macOS says the app "is damaged" — what now?
 
