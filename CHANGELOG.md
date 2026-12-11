@@ -12,6 +12,14 @@ public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix o
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
 
+## 1.5.2 — December 2026
+
+- Overlay dragging recovers more reliably when macOS pauses input.
+- New Edit Layout mode lets you move visible panels during a match without Accessibility permission.
+- Counter recommendations now make it clearer who counters whom, with a shortcut from revealed enemies in champion select.
+- Setup uses a compact grouped layout while keeping all current controls.
+- A one-time Home announcement introduces the Windows open beta and shows where to change the app language (Setup > Language).
+
 ## 1.5.1 — December 2026
 
 - Rift Companion now speaks 22 languages, with item, champion, rune and spell names in all 28 official Riot languages. Changing the language offers a Restart button that is enabled only when the effective language actually changes.
