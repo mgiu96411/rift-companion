@@ -12,6 +12,10 @@ public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix o
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
 
+## 1.6.1 — December 2026
+
+- Match stats now capture lane matchups and skill upgrade order more reliably.
+
 ## 1.6.0 — December 2026
 
 - Free match history is here. Open History to see your recent results, win rate, KDA, CS per minute and most-played champions. Matches you play with Rift Companion running are saved on this Mac, separately for each League account.
