@@ -12,6 +12,13 @@ public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix o
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
 
+## 1.6.0 — December 2026
+
+- Free match history is here. Open History to see your recent results, win rate, KDA, CS per minute and most-played champions. Matches you play with Rift Companion running are saved on this Mac, separately for each League account.
+- Community statistics use data from all 10 players in eligible matches. Sharing is on by default after you accept the updated Terms, unless usage statistics are off. You can turn off sharing in History and keep your personal match history.
+- The farm overlay now counts minions from the correct wave spawn times. It distinguishes missing CS data from a real zero.
+- Champion select gives team builds more room before you pick a champion. Build and rune recommendations appear after you choose.
+
 ## 1.5.2 — December 2026
 
 - Overlay dragging recovers more reliably when macOS pauses input.
