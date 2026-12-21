@@ -12,6 +12,10 @@ public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix o
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
 
+## 1.6.3 — December 2026
+
+- Match stats now keep more bottom lane matchups when other players switch roles and catch skill upgrades made just before the game ends.
+
 ## 1.6.2 — December 2026
 
 - Match stats can now recover missing lane matchups after a game and keep earlier skill upgrades across reconnects.
