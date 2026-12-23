@@ -5,12 +5,16 @@ All notable releases of Rift Companion, newest first. The canonical changelog li
 [riftcompanion.com/download](https://riftcompanion.com/download) or from
 [GitHub Releases](../../releases).
 
-Versions use a two-part `MAJOR.MINOR` scheme. Builds before 1.3 shipped under three-part
-internal labels (1.1 shipped as build 1.1.1, 1.2 as build 1.1.2); GitHub Releases carry the
-public two-part labels. 1.3.1 is a one-off patch exception (build-artifact fix only).
+Mac releases use `MAJOR.MINOR.PATCH`. Fixes increase the patch number, new features
+increase the minor number, and major redesigns of the whole app increase the major number.
+Early releases used shorter labels. Versions 1.1 and 1.2 shipped as builds 1.1.1 and 1.1.2.
 
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
+
+## 1.7.0 — December 2026
+
+- Search your match history, compare champions and patches, and export result cards. New matches can show purchases, skill upgrades and more reliable lane matchups.
 
 ## 1.6.3 — December 2026
 
