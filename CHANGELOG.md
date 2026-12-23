@@ -12,6 +12,10 @@ Early releases used shorter labels. Versions 1.1 and 1.2 shipped as builds 1.1.1
 The version entries below are Mac releases. The separate, unsigned Windows open beta has its own
 section at the end of this file.
 
+## 1.7.1 — December 2026
+
+- Updates download in the background. You choose when to install. Shared Windows links now go straight to the Windows download section.
+
 ## 1.7.0 — December 2026
 
 - Search your match history, compare champions and patches, and export result cards. New matches can show purchases, skill upgrades and more reliable lane matchups.
